@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suporte - ResolveJá</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/pages/profissionalLogadoDashboard.css">
+    <link rel="stylesheet" href="styles/pages/suporte.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-area">
+            <div class="wrapper">
+                <img src="assets/images/logo.png" alt="Logo da ResolveJá" class="logo">
+            </div>
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+
+        <div class="menu">
+            <a href="profissionalLogadoDashboard.html" class="menu-link" data-menu-item="dashboard">
+                <img src="assets/images/panel-icon.png" alt="">
+                <p>Painel</p>
+            </a>
+            <a href="profissionalLogadoPortfolio.html" class="menu-link" data-menu-item="portfolio">
+                <img src="assets/images/portfolio-icon.png" alt="">
+                <p>Meu Portfólio</p>
+            </a>
+            <a href="pageMensagemProfissional.html" class="menu-link" data-menu-item="messages">
+                <img src="assets/images/messages-icon.png" alt="">
+                <p>Mensagens</p>
+            </a>
+            <a href="avaliacoesProfissional.html" class="menu-link" data-menu-item="reviews">
+                <span class="material-symbols-rounded">star</span>
+                <p>Avaliações</p>
+            </a>
+            <a href="configuracaoPerfilProfissional.html" class="menu-link perfil-link" data-menu-item="settings">
+                <span class="material-symbols-rounded">settings</span>
+                <p>Configurações</p>
+            </a>
+            <a href="Suporte.html" class="menu-link menu-ativo">
+                <img src="assets/images/suporte.svg" alt="">
+                <p>Suporte</p>
+            </a>
+            <a href="#" class="menu-link" id="botao-sair">
+                <img src="assets/images/sair.svg" alt="">
+                <p>Sair</p>
+            </a>
+        </div>
+
+        <a href="configuracaoPerfilProfissional.html" class="user-box" data-menu-item="user-profile">
+            <img src="assets/images/profile-pic.png" alt="Foto de perfil do trabalhador">
+            <div class="user-info">
+                <p class="nome-user">Marcos Pontes</p>
+                <p class="tipo-user">Eletricista</p>
+            </div>
+        </a>
+    </aside>
+
+    <nav class="mobile-sidebar" id="sidebar-mobile">
+        <div class="logo-area">
+            <div class="wrapper">
+                <img src="assets/images/logo.png" alt="Logo da ResolveJá" class="logo">
+            </div>
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+        <span class="material-symbols-rounded">menu</span>
+    </nav>
+
+    <main class="suporte-main">
+    <h1>Sup<span>orte</span></h1>
+
+    <div class="cabecalho-suporte">
+        <div class="fonesuporte">
+            <img src="assets/images/fonesuporte.svg" alt="Ícone de suporte">
+        </div>
+
+        <div>
+            <h2>Como podemos Ajudar</h2>
+
+            <p class="texto-suporte">
+                Encontre respostas rápidas ou entre em contato com nossa equipe para resolver
+                qualquer problema.
+            </p>
+        </div>
+    </div>
+
+    <div class="barra-pesquisa">
+        <input type="text" placeholder="Digite sua dúvida" id="pesquisa-duvida">
+    </div>
+
+    <div class="lista-cards">
+        <div class="card">
+            <img src="assets/images/card1sup..svg" alt="">
+            <h3>Dúvidas Frequentes</h3>
+            <p>Encontre respostas para as principais dúvidas.</p>
+            <span class="seta">→</span>
+        </div>
+
+        <div class="card">
+            <img src="assets/images/card2sup.svg" alt="">
+            <h3>Falar com o Suporte</h3>
+            <p>Após selecionar essa opção você será direcionado para o e-mail do SAC</p>
+            <span class="seta">→</span>
+        </div>
+
+        <div class="card">
+            <img src="assets/images/card.3sup.svg" alt="">
+            <h3>Relatar um problema</h3>
+            <p>Precisa informar um erro ou situação ocorrida.</p>
+            <span class="seta">→</span>
+        </div>
+
+        <div class="card">
+            <img src="assets/images/card4sup.svg" alt="">
+            <h3>Meus Chamados</h3>
+            <p>Acompanhe suas solicitações.</p>
+            <span class="seta" id="seta-historico">→</span>
+        </div>
+    </div>
+
+    <section class="secao-duvidas">
+        <h2>Dúvidas Frequentes</h2>
+
+        <div class="lista-duvidas">
+            <div class="card-duvida">
+                <p>Como contratar um profissional?</p>
+                <span class="seta">→</span>
+            </div>
+
+            <div class="card-duvida">
+                <p>Como avaliar um profissional?</p>
+                <span class="seta">→</span>
+            </div>
+
+            <div class="card-duvida">
+                <p>Como cancelar um serviço?</p>
+                <span class="seta">→</span>
+            </div>
+
+            <div class="card-duvida">
+                <p>O que fazer se o profissional não comparecer?</p>
+                <span class="seta">→</span>
+            </div>
+
+            <div class="card-duvida">
+                <p>Como alterar meus dados?</p>
+                <span class="seta">→</span>
+            </div>
+
+            <div class="card-duvida">
+                <p>Como funcionam as avaliações do site?</p>
+                <span class="seta">→</span>
+            </div>
+        </div>
+    </section>
+    <section class="secao-historico">
+    <h2>Meu Histórico</h2>
+
+    <div class="lista-historico" id="lista-historico">
+    </div>
+</section>
+    <h2 class="titulo-inferior">Resolve<span>Já</span></h2>
+    </main>
+<script src="scripts/perfilProfissionalLogado.js"></script>
+<script src="scripts/perfilClienteLogado.js"></script>
+<script src="scripts/scripts.js"></script>
+<script src="scripts/suporte.js"></script>
+<script src="scripts/logout.js"></script>
+<script>
+    const sidebarMobile = document.querySelector("#sidebar-mobile");
+    const sidebar = document.querySelector("#sidebar");
+    const zona = 30;
+    const menuCliente = document.body.classList.contains("menu-cliente");
+
+    document.addEventListener("mousemove", function (evento) {
+        const pertoDaBorda = menuCliente
+            ? evento.clientX >= window.innerWidth - zona
+            : evento.clientX <= zona;
+
+        if (pertoDaBorda) {
+            sidebar.classList.add("active");
+        } else if (!sidebar.matches(":hover")) {
+            sidebar.classList.remove("active");
+        }
+    });
+
+    sidebarMobile.addEventListener("click", function () {
+        sidebar.classList.toggle("active-mobile");
+    });
+
+    document.addEventListener("click", function (evento) {
+        if (
+            sidebar.classList.contains("active-mobile") &&
+            !sidebar.contains(evento.target) &&
+            !sidebarMobile.contains(evento.target)
+        ) {
+            sidebar.classList.remove("active-mobile");
+        }
+    });
+</script>
+</body>
+
+</html>

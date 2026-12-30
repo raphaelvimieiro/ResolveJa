@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar senha - ResolveJá</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/pages/recuperarsenhacodigo.css">
+</head>
+
+<body>
+    <main class="recuperar-senha-codigo">
+        <img class="logo" src="assets/images/logo.png" alt="Logo ResolveJá">
+
+        <div class="nome-marca" aria-hidden="true">
+            <span>Resolve</span><strong>Já</strong>
+        </div>
+
+        <h1>RECUPERAR SENHA</h1>
+
+        <form action="NovaSenha.html" method="get">
+            <label for="email">E-mail</label>
+
+            <label for="codigo">Código de recuperação</label>
+            <input type="text" id="codigo" name="codigo" inputmode="numeric" placeholder="Inserir código" required>
+
+            <button type="submit">CONTINUAR</button>
+        </form>
+    </main>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/recuperarsenhacodigo.js"></script>
+</body>
+
+</html>

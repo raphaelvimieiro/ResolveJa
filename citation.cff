@@ -1,0 +1,29 @@
+message: Please cite this software using these metadata.
+title: ResolveJa
+authors:
+  - family-names: Gomes de Azevedo
+    given-names: Ana Clara
+  - family-names: da Silva Rocha
+    given-names: Iago
+  - family-names: dos Santos Almeida
+    given-names: Kayque
+  - family-names: Coelho de Azevedo
+    given-names: Marcos Paulo
+  - family-names: Procópio Vimieiro
+    given-names: Raphael
+  - family-names: Leandro da Silva
+    given-names: Samara
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Costa
+    given-names: Marco Rodrigo
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: 
+    given-names: 
+keywords:
+  - 
+  - 
+repository-code: 
+version: 1.0.0
+date-released: 2023-10-31

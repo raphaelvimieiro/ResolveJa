@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagem Profissional</title>
+
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/pages/profissionalLogadoDashboard.css">
+    <link rel="stylesheet" href="./styles/pages/pageMensagemProfissional.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+
+<body data-tipo="profissional">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-area">
+            <div class="wrapper">
+                <img src="assets/images/logo.png" alt="Logo da ResolveJá" class="logo">
+            </div>
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+
+        <div class="menu">
+            <a href="profissionalLogadoDashboard.html" class="menu-link">
+                <img src="assets/images/panel-icon.png" alt="">
+                <p>Painel</p>
+            </a>
+
+            <a href="profissionalLogadoPortfolio.html" class="menu-link">
+                <img src="assets/images/portfolio-icon.png" alt="">
+                <p>Meu Portfólio</p>
+            </a>
+
+            <a href="pageMensagemProfissional.html" class="menu-link menu-ativo">
+                <img src="assets/images/messages-icon.png" alt="">
+                <p>Mensagens</p>
+            </a>
+
+            <a href="avaliacoesProfissional.html" class="menu-link">
+                <img src="assets/images/star-icon.png" alt="">
+                <p>Avaliações</p>
+            </a>
+            <a href="configuracaoPerfilProfissional.html" class="menu-link perfil-link">
+                <span class="material-symbols-rounded">settings</span>
+                <p>Configurações</p>
+            </a>
+            <a href="Suporte.html" class="menu-link">
+                <img src="assets/images/suporte.svg" alt="">
+                <p>Suporte</p>
+            </a>
+            <a href="#" class="menu-link" id="botao-sair">
+                <img src="assets/images/sair.svg" alt="">
+                <p>Sair</p>
+            </a>
+        </div>
+
+        <a href="#" class="user-box">
+            <img src="assets/images/profile-pic.png" alt="Foto de perfil do trabalhador">
+            <div class="user-info">
+                <p class="nome-user">Marcos Pontes</p>
+                <p class="tipo-user">Eletricista</p>
+            </div>
+        </a>
+    </aside>
+
+    <nav class="mobile-sidebar" id="sidebar-mobile">
+        <div class="logo-area">
+            <div class="wrapper">
+                <img src="assets/images/logo.png" alt="Logo da ResolveJá" class="logo">
+            </div>
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+        <span class="material-symbols-rounded">menu</span>
+    </nav>
+
+    <main class="messages">
+        <div class="cabecalho">
+            <a href="profissionalLogadoPortfolio.html" class="btn-voltar">
+                <span class="material-symbols-rounded">arrow_back</span>Voltar
+            </a>
+            <h1 class="titulo">Mensagens Recebidas</h1>
+            <p class="subtitulo">Verifique aqui suas solicitações de mensagens</p>
+        </div>
+        <section class="messages__container">
+
+            <aside class="messages__contacts">
+
+                <div class="messages__contact-list">
+
+                    <!-- <div class="messages__contact">
+
+                        <img src="assets/images/cliente_Mariana.png" alt="Foto de Mariana">
+
+                        <div class="messages__contact-info">
+                            <h3>Mariana Costa</h3>
+                            <p>Olá! Gostaria de conversar sobre o serviço...</p>
+                        </div>
+
+                    </div>
+
+                    <div class="messages__contact">
+
+                        <img src="assets/images/foto_carlos.png" alt="Foto de Carlos">
+
+                        <div class="messages__contact-info">
+                            <h3>Carlos Oliveira</h3>
+                            <p>Qual o valor para realizar o serviço?</p>
+                        </div>
+
+                    </div>
+
+                    <div class="messages__contact">
+
+                        <img src="assets/images/foto_juliana.png" alt="Foto de Juliana">
+
+                        <div class="messages__contact-info">
+                            <h3>Juliana Santos</h3>
+                            <p>Você tem disponibilidade esta semana?</p>
+                        </div>
+
+                    </div>
+
+                    <div class="messages__contact">
+
+                        <img src="assets/images/foto_roberto.png" alt="Foto de Roberto">
+
+                        <div class="messages__contact-info">
+                            <h3>Roberto Almeida</h3>
+                            <p>Obrigado pelo atendimento!</p>
+                        </div>
+
+                    </div> -->
+
+                </div>
+
+            </aside>
+            <section class="messages__chat">
+                <div class="messages__header">
+
+                    <img src="assets/images/avatar2.svg" alt="">
+
+                    <div class="messages__header-info">
+                        <h2></h2>
+                    </div>
+
+                </div>
+                <div class="messages__history">
+                    <!-- <div class="message message--received">
+
+                        <div class="message__info">
+                            <img src="assets/images/cliente_Mariana.png" alt="">
+
+                            <div>
+                                <h3>Mariana Costa</h3>
+                                <p>Olá! Gostaria de conversar sobre o serviço.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="message message--sent">
+
+                        <div class="message__info">
+                            <img src="assets/images/profile-pic.png" alt="">
+
+                            <div>
+                                <h3>Eu</h3>
+                                <p>Olá, Boa tarde! Claro, como posso ajudar?</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="message message--received">
+
+                        <div class="message__info">
+                            <img src="assets/images/cliente_Mariana.png" alt="">
+
+                            <div>
+                                <h3>Mariana Costa</h3>
+                                <p>Preciso de ajuda com um serviço aqui em casa. Você poderia me explicar como funciona?
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="message message--sent">
+
+                        <div class="message__info">
+                            <img src="assets/images/profile-pic.png" alt="">
+
+                            <div>
+                                <h3>Eu</h3>
+                                <p>Claro! Me conte um pouco mais sobre o que você precisa.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="message message--received">
+
+                        <div class="message__info">
+                            <img src="assets/images/cliente_Mariana.png" alt="">
+
+                            <div>
+                                <h3>Mariana Costa</h3>
+                                <p>Gostaria de saber também quais dias você tem disponibilidade para realizar o serviço.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="message message--sent">
+
+                        <div class="message__info">
+                            <img src="assets/images/profile-pic.png" alt="">
+
+                            <div>
+                                <h3>Eu</h3>
+                                <p>Tenho disponibilidade nesta semana. Podemos combinar o melhor dia para você!</p>
+                            </div>
+                        </div>
+
+                    </div> -->
+
+                </div>
+                <div class="messages__input">
+
+                    <input type="text" placeholder="Digite sua mensagem...">
+
+                    <button type="button">Enviar</button>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+    <script>
+        const sidebarMobile = document.querySelector("#sidebar-mobile");
+        const sidebar = document.querySelector("#sidebar");
+        const zona = 30;
+
+        // abre o menu quando chega perto
+        document.addEventListener("mousemove", function (e) {
+            if (e.clientX < zona || e.clientX == zona) {
+                sidebar.classList.add("active");
+            }
+            else {
+                if (!sidebar.matches(":hover")) {
+                    sidebar.classList.remove("active");
+                }
+            }
+        });
+
+        sidebarMobile.addEventListener("click", function (e) {
+            e.stopPropagation();
+            if (sidebar.classList.contains("active-mobile")) {
+                sidebar.classList.remove("active-mobile");
+            } else {
+                sidebar.classList.add("active-mobile");
+            }
+        });
+
+        document.addEventListener("click", function (e) {
+            if (sidebar.classList.contains("active-mobile") && !sidebar.contains(e.target) && !sidebarMobile.contains(e.target)) {
+                sidebar.classList.remove("active-mobile");
+            }
+        });
+    </script>
+    <script src="./scripts/scripts.js"></script>
+    <script src="./scripts/mensagens.js"></script>
+    <script src="./scripts/chat.js"></script>
+    <script src="./scripts/perfilProfissionalLogado.js"></script>
+    <script src="./scripts/logout.js"></script>
+</body>
+
+</html>

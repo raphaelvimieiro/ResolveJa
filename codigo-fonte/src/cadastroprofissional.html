@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Resolve Já!</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/pages/cadastrocliente.css">
+    <link rel="stylesheet" href="styles/pages/cadastroprofissional.css">
+</head>
+<body>
+    <main class="cadastro-page">
+        <div class="brand-mark" aria-label="Resolve Já!">
+            <img src="assets/images/logo.png" alt="Resolve Já!">
+        </div>
+        <!--Direcionamento entre cliente e profissional-->
+        <form class="cadastro-form" action="criarPortfolio.html" method="get">
+            <fieldset class="tipo-conta" aria-label="Tipo de conta">
+                <label class="tipo-conta__opcao tipo-conta__opcao--ativa">
+                    <input type="radio" name="tipo-conta" value="profissional" checked>
+                    <span>Sou Profissional</span>
+                </label>
+                <label class="tipo-conta__opcao">
+                    <input type="radio" name="tipo-conta" value="cliente" onchange="window.location.href='cadastrocliente.html'"> <!-- vamos linkar as páginas -->
+                    <span>Sou Cliente</span>
+                </label>
+            </fieldset>
+            <!--Campo para colocar imagens -->
+            <section class="dados-iniciais" aria-label="Dados pessoais">
+                <label class="foto-upload">
+                    <input type="file" name="foto" accept="image/png, image/jpeg, image/webp">
+                    <span class="foto-editor" id="foto-editor">
+                        <img id="foto-preview" src="assets/images/icone-usuario-laranja.svg" alt="Pré-visualização da foto">
+                    </span>
+                    <span class="foto-upload__texto">Adicionar Foto</span>
+                    <span class="foto-upload__mensagem">JPG, PNG ou WEBP (até 2 MB)</span>
+                </label>
+            <!--Campo de registro ao cliente -->
+                <div class="nomes">
+                    <label>
+                        <span class="sr-only">Nome</span>
+                        <input type="text" name="nome" placeholder="Nome:" required>
+                    </label>
+                    <label>
+                        <span class="sr-only">Sobrenome</span>
+                        <input type="text" name="sobrenome" placeholder="Sobrenome:" required>
+                    </label>
+                </div>
+            </section>
+
+            <label class="campo campo-largo">
+                <span class="sr-only">E-mail</span>
+                <input type="email" name="email" placeholder="Email:" required>
+            </label>
+
+            <div class="linha linha-telefone">
+                <span class="prefixo">+55</span>
+                <label>
+                    <span class="sr-only">DDD</span>
+                    <input type="text" name="ddd" placeholder="DDD" inputmode="numeric" maxlength="2" required>
+                </label>
+                <label class="campo-flexivel">
+                    <span class="sr-only">Telefone</span>
+                    <input type="tel" name="telefone" placeholder="Telefone:" required>
+                </label>
+            </div>
+
+            <div class="linha">
+                <label class="campo-flexivel">
+                    <span class="sr-only">CPF</span>
+                    <input type="text" name="cpf" placeholder="CPF:" inputmode="numeric" required>
+                </label>
+                <label class="campo-flexivel">
+                    <span class="sr-only">CNPJ opcional</span>
+                    <input type="text" name="cnpj" placeholder="CNPJ (Opcional)" inputmode="numeric">
+                </label>
+            </div>
+
+            <label class="campo campo-largo">
+                <span class="sr-only">Especialidade</span>
+                <input type="text" name="especialidade" placeholder="Especialidade:">
+            </label>
+           
+            <label class="campo campo-largo upload-documento">
+                <span class="sr-only">Documento</span>
+                <input type="file" name="documento" accept=".pdf,.png,.jpg,.jpeg">
+                <span>RG ou CNH (.pdf, .png, .jpeg)</span>
+                <img src="assets/images/download.png" alt="Baixar documento" class="download-icon">
+            </label>
+
+            <div class="linha endereco-localizacao">
+                <label class="campo-flexivel">
+                    <span class="sr-only">Estado</span>
+                    <input type="text" name="estado" placeholder="Estado:" required>
+                </label>
+                <label class="campo-flexivel">
+                    <span class="sr-only">Cidade</span>
+                    <input type="text" name="cidade" placeholder="Cidade:" required>
+                </label>
+            </div>
+
+            <div class="linha endereco">
+                <label class="campo-pequeno">
+                    <span class="sr-only">CEP</span>
+                    <input type="text" name="cep" placeholder="CEP:" inputmode="numeric" required>
+                </label>
+                <label class="campo-flexivel">
+                    <span class="sr-only">Rua</span>
+                    <input type="text" name="rua" placeholder="Rua:" required>
+                </label>
+            </div>
+
+            <div class="linha">
+                <label class="campo-flexivel">
+                    <span class="sr-only">Bairro</span>
+                    <input type="text" name="bairro" placeholder="Bairro:" required>
+                </label>
+                <label class="campo-numero">
+                    <span class="sr-only">Número</span>
+                    <input type="text" name="numero" placeholder="Nº:" required>
+                </label>
+            </div>
+
+            <label class="campo campo-largo">
+                <span class="sr-only">Complemento</span>
+                <input type="text" name="complemento" placeholder="Complemento (bloco, apartamento, sala...):">
+            </label>
+
+            <fieldset class="raio-atendimento">
+                <legend>Qual o seu raio de atendimento?</legend>
+                <input id="raio-atendimento-controle" type="range" min="0" max="4" step="1" value="4" aria-label="Raio de atendimento em quilômetros">
+                <input id="raio-atendimento-valor" type="hidden" name="raio-atendimento" value="100">
+                <output id="raio-atendimento-selecionado" class="raio-atendimento__selecionado" aria-live="polite">100 km</output>
+                <div class="raio-atendimento__legendas">
+                  <span data-raio="5">5 km</span>
+                  <span data-raio="10">10 km</span>
+                  <span data-raio="20">20 km</span>
+                  <span data-raio="50">50 km</span>
+                  <span data-raio="100">100 km</span>
+                </div>
+            </fieldset>
+
+            <label class="campo senha">
+                <span class="sr-only">Senha</span>
+                <input type="password" name="senha" placeholder="Senha" required>
+                <button class="senha__icone" type="button" aria-label="Mostrar senha" aria-pressed="false">
+                    <img src="assets/images/olho aberto.png" alt="" aria-hidden="true">
+                </button>
+            </label>
+            <label class="campo senha">
+                <span class="sr-only">Confirmar senha</span>
+                <input type="password" name="confirmar-senha" placeholder="Confirmar senha" required>
+                <button class="senha__icone" type="button" aria-label="Mostrar senha" aria-pressed="false">
+                    <img src="assets/images/olho aberto.png" alt="" aria-hidden="true">
+                </button>
+            </label>
+
+            <button class="botao-principal" type="submit">Próximo Passo</button>
+        </form>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/cadastroFoto.js"></script>
+    <script src="scripts/cadastroprofissional.js"></script>
+</body>
+</html>

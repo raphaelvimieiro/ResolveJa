@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resolve Já!</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/pages/homepage.css">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+</head>
+
+<body id="homepage">
+    <header>
+        <div class="imgHeader">
+            <img src="assets/images/logo.png" alt="" id="logotype">
+            <h2 id="logoEscrita"><span>Resolve</span><span>Já</span></h2>
+        </div>
+        <div class="navbtn">
+            <a id="comoFunciona" href="#comoFuncionaSecao">Como Funciona</a>
+            <a id="perguntasFrequentes" href="#perguntasFrequentesSecao">Perguntas Frequêntes</a>
+            <a id="suporte" href="Suporte.html">Suporte</a>
+        </div>
+        <div class="loginbtn">
+            <a id="entrar" href="login.html">Entrar</a>
+            <a id="criarConta" href="cadastrocliente.html">Criar Conta</a>
+        </div>
+    </header>
+    <main>
+        <div class="paginaRecepcao" id="paginaRecepcao">
+            <div class="textoRecepcao">
+                <h4>Serviços residenciais com confiança de verdade</h4>
+                <h2>Contrate profissionais que <span>merecem</span> a sua confiança</h2>
+                <p>Sua casa em boas mãos. Encontre eletricistas, encanadores, pintores e muito mais em um só lugar.<br>
+                    Contrate no ResolveJá com a garantia de portfólios verificados e avaliações reais.</p>
+            </div>
+            <div class="imagemRecepcao">
+                <div class="banner">
+                    <h1>Encontre o <span>profissional ideal</span> para o seu projeto.</h1>
+                    <h3>Resolve<span>Já</span></h3>
+                </div>
+            </div>
+            <div class="btnRecepcao">
+                <a href="#comoFuncionaSecao">Sou cliente, quero contratar!</a>
+                <a href="#comoFuncionaSecao">Sou profissional, quero divulgar!</a>
+            </div>
+        </div>
+        <div class="comoFunciona" id="comoFuncionaSecao">
+            <h3>Passo a Passo</h3>
+            <h2>Como o ResolveJá funciona, do primeiro clique até o serviço avaliado.</h2>
+            <h4>O fluxo muda um pouco dependendo de quem está usando. Veja como fica para quem contrata e para quem
+                presta o serviço.</h4>
+            <div class="clienteProfissional" id="toggleClienteProfissional">
+                <input type="radio" id="cliente" name="menu-cliente-profissional" checked>
+                <label for="cliente" class="toggle-label">CLIENTE</label>
+
+                <input type="radio" id="profissional" name="menu-cliente-profissional">
+                <label for="profissional" class="toggle-label">PROFISSIONAL</label>
+
+                <div class="toggle-slider"></div>
+            </div>
+            <div class="passoAPassoCliente" id="passoAPassoCliente">
+                <div class="passoUm">
+                    <p class="indicadorPassoCliente">01</p>
+                    <h3 class="indicadorPassoCliente">Primeiro Passo</h3>
+                    <h2>Diga o que você precisa</h2>
+                    <h4>Escolha o tipo de serviço: elétrica, pintura, etc. E filtre pela sua região.</h4>
+                    <div id="exemploUm">
+                        <h3>Eletricista</h3>
+                        <h3>Belo Horizonte</h3>
+                    </div>
+                </div>
+                <div class="passoDois">
+                    <p class="indicadorPassoCliente">02</p>
+                    <h3 class="indicadorPassoCliente">Segundo Passo</h3>
+                    <h2>Compare os profissionais lado a lado</h2>
+                    <h4>Veja no painel os profissionais que atendem a sua ergião filtrando por especialidade e
+                        avaliação!</h4>
+                    <div id="exemploDois">
+                        <p>Maria F.</p>
+                        <p>Babá</p>
+                        <p>Michael B.</p>
+                        <p>Jardineiro</p>
+                        <div class="estrelasExDois">
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                        </div>
+                        <div class="estrelasExDois-02">
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="passoTres">
+                    <p class="indicadorPassoCliente">03</p>
+                    <h3 class="indicadorPassoCliente">Terceiro Passo</h3>
+                    <h2>Peça um orçamento pelo chat</h2>
+                    <h4>Envie mensagem direto para o profissional escolhido, explique o serviço e combine valores.</h4>
+                    <div id="exemploTres">
+                        <p>Preciso arrumar um vazamento na cozinha, você tem disponibilidade essa semana?</p>
+                        <p>Olá! Tenho sim! Qual dia fica melhor para você?</p>
+                    </div>
+                </div>
+                <div class="passoQuatro">
+                    <p class="indicadorPassoCliente">04</p>
+                    <h3 class="indicadorPassoCliente">Quarto passo</h3>
+                    <h2>Serviço feito, avaliação enviada!</h2>
+                    <h4>Depois que o trabalho for concluído, avalie o profissional com nota e comentario(opicional).
+                        Ajudando os proximos clientes em suas escolhas!</h4>
+                    <div id="exemploQuatro">
+                        <div class="estrelasExQuatro">
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                        </div>
+                        <p>Ótimo trabalho! Muito organizado e ágil!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="passoAPassoProfissional" id="passoAPassoProfissional" style.display="none">
+                <div class="passoUm">
+                    <p class="indicadorPassoProfissional">01</p>
+                    <h3 class="indicadorPassoProfissional">Primeiro Passo</h3>
+                    <h2>Crie seu portifólio Online</h2>
+                    <h4>Mostre para seus clientes tudo aquilo que você tem para oferecer</h4>
+                    <div id="exemploUmProfissional">
+                        <div class="addPhotoIcon"><span class="material-symbols-rounded">add_a_photo</span></div>
+                        <div class="addPhotoIcon"><span class="material-symbols-rounded">add_a_photo</span></div>
+                        <div class="addPhotoIcon"><span class="material-symbols-rounded">add_a_photo</span></div>
+                        <div class="addPhotoIcon"><span class="material-symbols-rounded">add_a_photo</span></div>
+                        <div class="addPhotoIcon"><span class="material-symbols-rounded">add_a_photo</span></div>
+                    </div>
+                </div>
+
+                <div class="passoDois">
+                    <p class="indicadorPassoProfissional">02</p>
+                    <h3 class="indicadorPassoProfissional">Segundo Passo</h3>
+                    <h2>Negocie Com seus Clientes</h2>
+                    <h4>Marque visitas e faça negociações de forma mais rápida e prática com seus clientes.</h4>
+                    <div id="exemploDoisProfissional">
+                        <p>Olá! Preciso fazer um orçamento para fazer a parte elétrica da minha casa. Pode me ajudar?
+                        </p>
+                        <p>Claro! Podemos marcar uma visita?</p>
+                    </div>
+                </div>
+                <div class="passoTres">
+                    <p class="indicadorPassoProfissional">03</p>
+                    <h3 class="indicadorPassoProfissional">Terceiro passo</h3>
+                    <h2>Avalie o seu cliente</h2>
+                    <h4>Faça uma avaliação do seu cliente para que outros profissionais saibam com quem estão lidando.
+                    </h4>
+                    <div id="exemploQuatro">
+                        <div class="estrelasExQuatro">
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                            <span class="material-symbols-rounded">star</span>
+                        </div>
+                        <p>Cliente muito carismático! Me recepcionou muito bem!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="perguntasFrequentes" id="perguntasFrequentesSecao">
+            <h1>Perguntas Frequentes</h1>
+            <div class="pergunta01">
+                <h2>Preciso pagar para usar o ResolveJá?</h2>
+                <p>Criar a sua conta, buscar profissionais e pedir orçamentos é totalmente gratuito, tanto para clientes
+                    quanto para profissionais.</p>
+            </div>
+            <div class="pergunta02">
+                <h2>Como as avaliações funcionam?</h2>
+                <p>Após a conclusão do serviço o cliente avalia o profissional com uma nota de 0 a 5, podendo fazer um
+                    comentário(opcional) sobre o serviço. O profissional também deve avaliar o cliente após a conclusão.
+                </p>
+            </div>
+            <div class="pergunta03">
+                <h2>Quantas fotos posso inserir no meu portifólio?</h2>
+                <p>O seu portifólio comporta até 10 imagens(JPG, JPEG, PNG ou WebP), com até 5mb cada.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="equipe">
+            <button><a href="https://github.com/iQuezin" target="_blank">Kayque dos Santos</a></button>
+            <button><a href="https://github.com/raphaelvimieiro" target="_blank">Raphael Procópio</a></button>
+            <button><a href="https://github.com/AnaClaraGomes33" target="_blank">Ana Clara Gomes</a></button>
+            <button><a href="https://github.com/Samaraleandro" target="_blank">Samara Leandro da Silva</a></button>
+            <button><a href="https://github.com/Lumbrigoide" target="_blank">Iago da Silva</a></button>
+            <button><a href="https://github.com/marcosazevedo2112" target="_blank">Marcos Paulo Coelho</a></button>
+        </div>
+        <h2>Orientador: Marco Rodrigo</h2>
+        <button id="githubLink"><a
+                href="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2026-2-e1-proj-web-t5-g1-ResolveJa"
+                target="_blank">Repositorio do GitHub</a></button>
+        <p id="logoEscrita">Resolve<span>Já</span></p>
+        <p>© 2026 ResolveJá. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts/homepage.js"></script>
+</body>
+
+</html>

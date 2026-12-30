@@ -1,0 +1,1621 @@
+@import url('https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+* {
+    font-family: var(--default-font);
+}
+
+body {
+    width: 100%;
+    height: 200vh;
+    background-color: var(--color-bg);
+}
+
+/* Cabeçalho da Página*/
+
+header {
+    width: 100%;
+    height: 80px;
+    position: sticky;
+    background-color: var(--color-bg);
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.252);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.imgHeader{
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: var(--default-font);
+    font-size: 30px;
+    font-weight: 300;
+    color: var(--color-orange);
+
+    span:first-child{
+        color: var(--color-blue);
+    }
+}
+
+
+#logotype {
+    width: 100px;
+}
+
+.navbtn {
+    padding: 10px;
+    align-content: center;
+}
+
+.navbtn a {
+    margin: 0 5px;
+    background-color: transparent;
+    border: none;
+    color: var(--color-blue);
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.15s all ease-in-out;
+    text-decoration: none;
+    font-family: 'Poppins';
+}
+.navbtn a:hover {
+    color: var(--color-orange);
+}
+
+.loginbtn {
+    padding: 10px;
+    align-content: center;
+
+    a {
+        text-decoration: none;
+        margin: 2px;
+        border-radius: 7px;
+        padding: 7px;
+        font-family: 'Poppins';
+    }
+}
+
+#entrar{
+    border: none;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-blue);
+    cursor: pointer;
+    transition: 0.15s all ease-in-out;
+}
+#entrar:hover {
+    color: var(--color-light-purple);
+}
+
+#criarConta {
+    font-size: 15px;
+    font-weight: 600;
+    background-color: var(--color-orange);
+    border: none;
+    color: var(--color-blue);
+    cursor: pointer;
+    transition: 0.15s all ease-in-out;
+}
+#criarConta:hover {
+    color: var(--color-orange);
+    background-color: var(--color-blue);
+}
+
+/*Corpo da Página*/
+
+main {
+    height: max-content;
+}
+
+.paginaRecepcao {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 5% 45%;
+    grid-template-rows: 50% 50%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.252);
+}
+
+.textoRecepcao {
+    padding: 20px;
+}
+
+.textoRecepcao h4{
+    color: var(--color-orange);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin: 20px 0;
+    text-align: start;
+}
+
+.textoRecepcao h2 {
+    font-size: 40px;
+    text-align: start;
+    letter-spacing: 1.2px;
+    font-weight: 400;
+    color: var(--color-blue);
+    margin-bottom: 30px;
+
+    h2, span {
+        font-size: 44px;
+        color: var(--color-orange);
+        font-family: "Averia Gruesa Libre", system-ui;
+    }
+}
+
+.textoRecepcao p{
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--color-blue);
+    text-align: start;
+}
+
+.imagemRecepcao {
+    grid-column: 2 / span 3;
+    grid-template-rows: 1 / span 2;
+    padding: 20px 50px;
+}
+
+.imagemRecepcao .banner {
+    width: 60%;
+    height: 150%;
+    background-color: var(--color-blue);
+    justify-self: center;
+    background-image: 
+    linear-gradient(to top, rgb(5, 8, 63), rgba(14, 2, 77, 0.822), rgba(243, 168, 5, 0.137)), 
+    url('../../assets/images/homepageImages/jardineiroTrabalhando.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: 0 0 20px black;
+
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: repeat(5, 1fr);
+
+    h1 {
+        grid-column: 1 / span 3;
+        grid-row: 4;
+        text-align: center;
+        font-size: 25px;
+        color: var(--color-light-purple);
+        font-weight: 400;
+        line-height: 30px;
+        letter-spacing: 1px;
+        padding: 0 20px;
+    }
+    h1 span {
+        color: var(--color-orange);
+        font-weight: 600;
+    }
+    h3 {
+        grid-column: 2;
+        grid-row: 5;
+        text-align: center;
+        margin-top: 10px;
+        color: var(--color-light-purple);
+        font-weight: 300;
+        align-self: center;
+    }
+    h3 span {
+        color: var(--color-orange);
+    }
+}
+
+.paginaRecepcao .btnRecepcao {
+    padding: 0 0 0 20px;
+    margin: 30px 0 0;
+    grid-column: 1 / span 2;
+    grid-row: 2;
+
+}
+
+.paginaRecepcao .btnRecepcao a{
+    width: auto;
+    height: max-content;
+    margin: 0 30px 0 0;
+    font-size: 18px;
+    padding: 7px 10px;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius: 20px;
+    border: 2px solid var(--color-blue);
+    background-color: var(--color-orange);
+    color: var(--color-blue);
+    transition: 0.2s all ease-in-out;
+    text-decoration: none;
+}
+
+.paginaRecepcao .btnRecepcao a:hover{
+    background-color: var(--color-blue);
+    color: var(--color-orange);
+}
+
+.paginaRecepcao .btnRecepcao a:first-child{
+    background-color: var(--color-bg);
+}
+.paginaRecepcao .btnRecepcao a:first-child:hover{
+    background-color: var(--color-blue);
+    color: var(--color-light-purple);
+}
+
+/*Como Funciona*/
+.comoFunciona {
+    height: 150vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+    grid-template-rows: repeat(5, 1fr);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.252);
+    padding: 0 0 10px;
+}
+.comoFunciona h3 {
+    height: 100%;
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 10px;
+    justify-self: center;
+    align-content: top;
+    color: var(--color-orange);
+    letter-spacing: 1px;
+}
+.comoFunciona h2 {
+    height: 100%;
+    grid-column: 2 / span 3;
+    grid-row: 1;
+    font-size: 27px;
+    font-weight: 600;
+    text-align: center;
+    align-content: center;
+}
+.comoFunciona h4 {
+    width: 60%;
+    height: 100%;
+    grid-column: 2 / span 3;
+    grid-row: 1;
+    align-content: end;
+    justify-self: center;
+    padding: 10px 0 0;
+    text-align: center;
+    font-weight: 300;
+    font-size: 13px;
+}
+
+.clienteProfissional {
+    height: max-content;
+    width: 100%;
+    position: relative;
+    display: flex;
+    grid-column: 3;
+    grid-row: 2;
+    justify-self: center;
+    align-self: top;
+    margin-top: 20px;
+    border: 2px solid var(--color-blue);
+    padding: 7px;
+    border-radius: 100px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.224);
+    user-select: none;
+    justify-content: space-evenly;
+}
+.clienteProfissional input[type="radio"] {
+    display: none;
+}
+.toggle-label{
+    width: 100%;
+    z-index: 2;
+    transition: color 0.3s ease;
+    text-align: center;
+    font-size: 15px;
+
+}
+.toggle-label:nth-child(4) {
+    text-align: center;
+}
+
+.toggle-slider {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: calc(50% - 4px);
+    height: calc(100% - 8px);
+    background-color: var(--color-blue);
+    border-radius: 100px;
+    z-index: 1;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+} 
+
+#cliente:checked ~ .toggle-slider {
+    transform: translateX(0);
+}
+#profissional:checked ~ .toggle-slider {
+    width: calc(50% - 4px);
+    transform: translateX(100%);
+}
+#cliente:checked ~ fallback-cliente,
+#cliente:checked ~ label[for="cliente"] {
+    color: var(--color-light-purple);
+}
+#profissional:checked ~ label[for="profissional"] {
+    color: var(--color-orange);
+}
+
+/*Passo a Passo - Cliente Checked*/
+
+.passoAPassoCliente, .passoAPassoProfissional {
+    grid-column: 2 / span 3;
+    grid-row: 2 / span 5;
+}
+
+.passoAPassoProfissional {
+    display: "";
+}
+
+/*Passo 01*/
+.passoUm {
+    width: 100%;
+    height: 25%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.passoUm p {
+    height: 50px;
+    width: 50px;
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    align-self: center;
+    justify-self: center;
+    margin-right: 50px;
+
+    font-family: "Black Ops One";
+    font-size: 27px;
+    text-align: center;
+    align-content: center;
+    color: var(--color-light-purple);
+    background-color: var(--color-blue);
+    padding: 5px;
+    border: 2px solid var(--color-light-purple);
+    border-radius: 100px;
+}
+.passoUm h3 {
+    grid-column: 2;
+    grid-row: 2;
+    align-content: end;
+    justify-self: start;
+    margin: 0;
+
+    font-size: 15px;
+    color: var(--color-light-purple);
+}
+.passoUm h2 {
+    grid-column: 2 / span 3;
+    grid-row: 3;
+    align-content: start;
+    justify-self: start;
+
+    font-size: 18px;
+}
+.passoUm h4 {
+    width: 100%;
+    grid-column: 2 / span 3;
+    grid-row: 3;
+    align-content: end;
+    justify-self: start;
+    text-align: left;
+    padding-bottom: 5px;
+}
+.passoUm #exemploUm {
+    width: 100%;
+    height: 90%;
+    grid-column: 2 / span 3;
+    grid-row: 4 / span 5;
+    align-self: center;
+    justify-self: start;
+
+    background-color: var(--color-blue);
+    border: 2px solid var(--color-light-purple);
+    border-radius: 10px;
+}
+
+#exemploUm {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#exemploUm > h3 {
+    height: 40px;
+    width: 100px;
+    text-align: center;
+    align-content: center;
+    align-self: center;
+    background-color: var(--color-light-purple);
+    color: var(--color-blue);
+    border-radius: 10px;
+    font-weight: 600;
+}
+#exemploUm h3:nth-child(2) {
+    width: 140px;
+}
+
+.passoUm #exemploUmProfissional {
+    width: 100%;
+    height: 90%;
+    grid-column: 2 / span 3;
+    grid-row: 4 / span 5;
+    align-self: center;
+    justify-self: start;
+
+    background-color: #EEEAD6;
+    border: 1.9px solid var(--color-blue);
+    border-radius: 10px;
+}
+
+#exemploUmProfissional {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.addPhotoIcon {
+    height: 45px;
+    width: 45px;
+    background-color: #CFCFCF;
+    align-self: center;
+    align-content: center;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 7px gray;
+}
+.addPhotoIcon > span {
+    width: 100%;
+    justify-self: center;
+    font-size: 30px;
+    color: #434343;
+}
+
+
+/*Passo 02*/
+.passoDois {
+    width: 100%;
+    height: 25%;
+    grid-column: 2 / span 3;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.passoDois p {
+    height: 50px;
+    width: 50px;
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    align-self: start;
+    justify-self: center;
+    margin-right: 50px;
+
+    font-family: "Black Ops One";
+    font-size: 27px;
+    text-align: center;
+    align-content: center;
+    color: var(--color-light-purple);
+    background-color: var(--color-blue);
+    padding: 5px;
+    border: 2px solid var(--color-light-purple);
+    border-radius: 100px;
+}
+.passoDois h3 {
+    grid-column: 2;
+    grid-row: 2;
+    align-content: start;
+    justify-self: start;
+    margin: 0;
+
+    font-size: 15px;
+    color: var(--color-light-purple);
+}
+.passoDois h2 {
+    grid-column: 2 / span 3;
+    grid-row: 2 ;
+    align-content: end;
+    justify-self: start;
+
+    font-size: 18px;
+}
+.passoDois h4 {
+    width: 100%;
+    grid-column: 2 / span 3;
+    grid-row: 3;
+    align-content: end;
+    justify-self: start;
+    text-align: left;
+    padding-bottom: 5px;
+}
+#exemploDois {
+    width: 100%;
+    height: 90%;
+    grid-column: 2 / span 3;
+    grid-row: 4 / span 5;
+    align-self: center;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    background-color: var(--color-blue);
+    border: 2px solid var(--color-light-purple);
+    border-radius: 10px;
+}
+#exemploDois p {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    padding: 0 5px;
+    
+    font-family: "Poppins";
+    font-size: 18px;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    color: var(--color-orange);
+}
+#exemploDois p:nth-child(2) {
+    justify-content: end;
+}
+#exemploDois p:nth-child(3) {
+    grid-row: 2;
+    justify-content: start;
+}
+#exemploDois p:nth-child(4) {
+    grid-row: 2;
+    justify-content: end;
+}
+#exemploDois .estrelasExDois {
+    color: var(--star-color);
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0 5px;
+    font-variation-settings: "FILL" 1;
+    text-shadow: 0 0 10px var(--star-color);
+}
+#exemploDois .estrelasExDois-02 {
+    color: var(--star-color);
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0 5px;
+    font-variation-settings: "FILL" 1;
+    text-shadow: 0 0 10px var(--star-color);
+}
+
+#exemploDoisProfissional {
+    width: 100%;
+    height: 90%;
+    grid-column: 2 / span 3;
+    grid-row: 4 / span 5;
+    align-self: center;
+    padding: 3px 5px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    background-color: white;
+    border: 2px solid var(--color-blue);
+    border-radius: 10px;
+}
+#exemploDoisProfissional p {
+    grid-column: 1;
+    grid-row: 1;
+    width: 95%;
+    height: 80%;
+    margin: 0 0 0 5px;
+    padding: 0;
+    align-self: center;
+    justify-self: start;
+    text-align: left;
+    padding: 0 5px;
+
+    font-family: "Poppins";
+    font-size: 10px;
+    color: black;
+    background-color: var(--color-light-purple);
+    border-radius: 10px 10px 10px 0;
+    border: 1px solid rgb(123, 4, 208);
+}
+#exemploDoisProfissional p:nth-child(2) {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+    margin: 0 5px 0 0;
+    border-radius: 10px 10px 0 10px;
+    border: 1px solid var(--color-orange);
+    background-color: var(--color-light-orange);
+}
+
+/*Passo 03*/
+.passoTres {
+    width: 100%;
+    height: 25%;
+    grid-column: 2 / span 3;
+    grid-row: 4;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.passoTres p {
+    height: 50px;
+    width: 50px;
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    align-self: start;
+    justify-self: center;
+    margin-right: 50px;
+
+    font-family: "Black Ops One";
+    font-size: 27px;
+    text-align: center;
+    align-content: center;
+    color: var(--color-light-purple);
+    background-color: var(--color-blue);
+    padding: 5px;
+    border: 2px solid var(--color-light-purple);
+    border-radius: 100px;
+}
+.passoTres h3 {
+    grid-column: 2;
+    grid-row: 2;
+    align-content: start;
+    justify-self: start;
+    margin: 0;
+
+    font-size: 15px;
+    color: var(--color-light-purple);
+}
+.passoTres h2 {
+    grid-column: 2 / span 3;
+    grid-row: 2 ;
+    align-content: end;
+    justify-self: start;
+
+    font-size: 18px;
+}
+.passoTres h4 {
+    width: 100%;
+    grid-column: 2 / span 3;
+    grid-row: 3;
+    align-content: end;
+    justify-self: start;
+    text-align: left;
+    padding-bottom: 5px;
+}
+#exemploTres {
+    width: 100%;
+    height: 90%;
+    grid-column: 2 / span 3;
+    grid-row: 4 / span 5;
+    align-self: center;
+    padding: 3px 5px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    background-color: white;
+    border: 2px solid var(--color-blue);
+    border-radius: 10px;
+}
+#exemploTres p {
+    grid-column: 1;
+    grid-row: 1;
+    width: 95%;
+    height: 80%;
+    margin: 0 0 0 5px;
+    padding: 0;
+    align-self: center;
+    justify-self: start;
+    text-align: left;
+    padding: 0 5px;
+
+    font-family: "Poppins";
+    font-size: 10px;
+    color: black;
+    background-color: var(--color-light-purple);
+    border-radius: 10px 10px 10px 0;
+    border: 1px solid rgb(123, 4, 208);
+}
+#exemploTres p:nth-child(2) {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+    margin: 0 5px 0 0;
+    border-radius: 10px 10px 0 10px;
+    border: 1px solid var(--color-orange);
+    background-color: var(--color-light-orange);
+}
+
+/*Passo 04*/
+.passoQuatro {
+    width: 100%;
+    height: 25%;
+    grid-column: 2 / span 3;
+    grid-row: 4;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.passoQuatro p {
+    height: 50px;
+    width: 50px;
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    align-self: start;
+    justify-self: center;
+    margin-right: 50px;
+
+    font-family: "Black Ops One";
+    font-size: 27px;
+    text-align: center;
+    align-content: center;
+    color: var(--color-light-orange);
+    background-color: var(--color-blue);
+    padding: 5px;
+    border: 2px solid var(--color-orange);
+    border-radius: 100px;
+}
+.passoQuatro h3 {
+    grid-column: 2;
+    grid-row: 2;
+    align-content: start;
+    justify-self: start;
+    margin: 0;
+
+    font-size: 15px;
+    color: var(--color-orange);
+}
+.passoQuatro h2 {
+    grid-column: 2 / span 3;
+    grid-row: 2 ;
+    align-content: end;
+    justify-self: start;
+
+    font-size: 18px;
+}
+.passoQuatro h4 {
+    width: 100%;
+    grid-column: 2 / span 3;
+    grid-row: 3;
+    align-content: end;
+    justify-self: start;
+    text-align: left;
+    padding-bottom: 5px;
+}
+#exemploQuatro {
+    width: 100%;
+    height: 90%;
+    grid-column: 2 / span 3;
+    grid-row: 4 / span 5;
+    align-self: center;
+    padding: 3px 5px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1;
+
+    background-color: white;
+    border: 2px solid var(--color-blue);
+    border-radius: 10px;
+}
+#exemploQuatro .estrelasExQuatro {
+    align-self: center;
+    justify-self: center;
+    font-variation-settings: "FILL" 1;
+    color: var(--star-color);
+    text-shadow: 0 0 10px var(--star-color);
+}
+#exemploQuatro p {
+    grid-column: 2;
+    grid-row: 1;
+    width: 95%;
+    height: 80%;
+    margin: 0 0 0 5px;
+    padding: 0;
+    align-self: center;
+    justify-self: start;
+    text-align: left;
+    padding: 0 5px;
+
+    font-family: "Poppins";
+    font-size: 10px;
+    text-align: center;
+    color: black;
+    background-color: transparent;
+    border-radius: 10px;
+    border: 1px solid rgb(123, 4, 208);
+}
+
+/*Correção de cores Profissional*/
+#passoAPassoProfissional > .passoUm {
+    p {
+        color: var(--color-light-orange);
+        border-color: var(--color-orange);
+    }
+    h3 {
+        color: var(--color-orange);
+    }
+}
+
+#passoAPassoProfissional > .passoDois {
+    p {
+        color: var(--color-light-orange);
+        border-color: var(--color-orange);
+    }
+    h3 {
+        color: var(--color-orange);
+    }
+
+    #exemploDoisProfissional {
+        p {
+            color: var(--color-blue);
+        }
+        p:nth-child(1) {
+            border-color: var(--color-blue);
+        }
+    }
+}
+
+#passoAPassoProfissional > .passoTres {
+    h3 {
+        color: var(--color-orange);
+    }
+}
+
+/*Indicadores de passo*/
+
+#passoAPassoCliente .indicadorPassoCliente{
+    color: var(--color-light-purple);
+    border-color: var(--color-light-purple);
+
+    transition: all 0.4s ease;
+}
+
+#passoAPassoCliente .indicadorPassoCliente.ativo {
+    color: var(--color-orange);
+    border-color: var(--color-orange);
+}
+
+#passoAPassoProfissional .indicadorPassoProfissional{
+    color: var(--color-light-orange);
+    border-color: var(--color-orange);
+
+    transition: all 0.4s ease;
+}
+
+#passoAPassoProfissional .indicadorPassoProfissional.ativo {
+    color: var(--color-light-purple);
+    border-color: var(--color-light-purple);
+}
+
+/*Perguntas Frequentes*/
+.perguntasFrequentes {
+    width: 100%;
+    height: 75vh;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.252);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.perguntasFrequentes h1 {
+    grid-row: 1;
+    width: 100%;
+    align-self: start;
+    text-align: center;
+    grid-column: 1 / span 3;
+    margin-top: 20px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    font-size: 30px;
+    color: var(--color-blue);
+}
+.perguntasFrequentes h2 {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+.perguntasFrequentes p {
+    margin: 10px 0;
+    line-height: 22px;
+}
+.pergunta01 {
+    width: 60%;
+    grid-column: 1 / span 4;
+    grid-row: 1;
+    align-self: end;
+    justify-self: center;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.474);
+}
+.pergunta02 {
+    width: 60%;
+    grid-column: 1 / span 4;
+    grid-row: 2;
+    align-self: center;
+    justify-self: center;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.474);
+}
+.pergunta03 {
+    width: 60%;
+    grid-column: 1 / span 4;
+    grid-row: 3;
+    align-self: start;
+    justify-self: center;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.474);
+}
+
+footer {
+    width: 100%;
+    height: 20vh;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    background-color: var(--color-blue);
+}
+footer .equipe {
+    grid-column: 1 / span 6;
+    grid-row: 1;
+    align-self: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+footer .equipe button {
+    background-color: transparent;
+    border: none;
+    color: var(--color-light-orange);
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s all ease-in-out;
+}
+footer button a {
+    text-decoration: none;
+    color: inherit;
+}
+footer .equipe button:hover {
+    color: var(--color-light-purple);
+}
+footer h2 {
+    grid-column: 2 / span 2;
+    grid-row: 2;
+    align-self: center;
+    justify-self: center;
+    color: var(--color-light-orange);
+    font-family: "Poppins";
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+footer #githubLink  {
+    grid-column: 4 / span 2;
+    grid-row: 2;
+    cursor: pointer;
+    transition: 0.2s all ease-in-out;
+
+    background-color: transparent;
+    border: none;
+    color: var(--color-light-orange);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+footer #githubLink:hover {
+    color: var(--color-light-purple);
+}
+
+footer #logoEscrita {
+    grid-column: 1;
+    grid-row: 3;
+    font-size: 20px;
+    letter-spacing: 1.2px;
+    color: var(--color-light-purple);
+    
+    span {
+        color: var(--color-orange);
+    }
+}
+footer p {
+    grid-column: 3 / span 2;
+    grid-row: 3;
+    align-self: center;
+    justify-self: center;
+    color: var(--color-light-orange);
+    font-family: "Poppins";
+    font-size: 13px;
+}
+
+
+/*Responsividade*/
+@media (max-width: 900px) {
+    body {
+        width: 100%;
+        height: 100%;
+    }
+
+    header {
+        font-family: 'Poppins';
+        display: grid;
+        grid-template-columns:repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        position: -webkit-sticky;
+        position: sticky;
+        top: 0;
+        left: 0;
+        z-index: 1001;
+    }
+
+    .imgHeader {
+        grid-row: 1;
+        grid-column: 1;
+        margin: 0;
+        padding: 0;
+    }
+
+    #logotype {
+        width: 60px;
+    }
+    .imgHeader h2 {
+        display: none;
+    }
+
+    .navbtn {
+        grid-row: 2;
+        grid-column: 1 / span 3;
+        font-size: 12px;
+        justify-self: center;
+    }
+
+    .loginbtn {
+        grid-column: 2/ span 3;
+        grid-row: 1;
+        justify-self: end;
+    }
+
+    #entrar, #criarConta {
+        font-size: 12px;
+    }
+    .paginaRecepcao {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+    .imagemRecepcao {
+        display: none;
+    }
+    .paginaRecepcao .textoRecepcao {
+        grid-row: 1 / span 3;
+        grid-column: 1 / span 2;
+        justify-self: space-between;
+        align-self: start;
+
+        h2 {
+            margin: 0 0 30px;
+            text-align: center;
+        }
+        h4 {
+            margin: 50px 0;
+            text-align: center;
+        }
+        p {
+            margin: 50px 0 0;
+            text-align: center;
+        }
+    }
+    .paginaRecepcao .btnRecepcao {
+        grid-row: 3 / span 4;
+        grid-column: 1 / span 2;
+        margin: 30px 0 0;
+        padding: 30% 0 30%;
+        align-items: center;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+
+        
+        a {
+            flex-direction: column;
+            font-size: 15px;
+            width: max-content;
+            margin: 0 0 30px 0;
+        }
+    }
+    
+    .comoFunciona {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+
+        h3:nth-child(1) {
+            height: max-content;
+            grid-row: 1;
+            grid-column: 1 / span 5;
+            justify-content: center;
+            align-self: start;
+        }
+        h2:nth-child(2)  {
+            height: max-content;
+            grid-row: 1;
+            grid-column: 1 / span 5;
+            font-size: 15px;
+            margin: 0 10px;
+            justify-content: center;
+            align-self: center;
+        }
+        h4:nth-child(3) {
+            width: 90%;
+            height: max-content;
+            grid-row: 1;
+            grid-column: 1 / span 5;
+            justify-content: center;
+            align-self: end;
+        }
+    }
+
+    .comoFunciona .clienteProfissional {
+        grid-row: 2;
+        grid-column: 2 / span 3;
+        align-self: flex-start;
+
+        label {
+            font-size: 11px;
+        }
+    }
+
+    .comoFunciona .passoAPassoCliente {
+        grid-row: 2 / span 5;
+        grid-column: 1 / span 5;
+        padding: 15% 0 0;
+        margin: 10px 20px 0;
+    }
+
+    .passoUm {
+        height: max-content;
+
+        border: 1px solid transparent;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+        background-color: var(--color-white);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        padding: 15px;
+        margin-bottom: 20px;
+
+        p {
+            grid-row: 1;
+            grid-column: 1;
+            margin: 0;
+        }
+        h3 {
+            grid-row: 1;
+            grid-column: 2 / span 3;
+            align-content: start;
+            font-size: 13px;
+        }
+        h2 {
+            grid-row: 1;
+            grid-column: 2 / span 4;
+            align-content: center;
+            text-align: start;
+            font-size: 15px;
+        }
+        h4 {
+            grid-row: 1 / span 2;
+            grid-column: 2 / span 4;
+            align-content: center;
+            text-align: justify;
+        }
+        #exemploUm {
+            grid-column: 1 / span 4;
+            grid-row: 2 / span 3;
+            align-self: end;
+            height: 70px;
+        }
+    }
+
+
+    .passoDois {
+        border: 1px solid transparent;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+        background-color: var(--color-white);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        padding: 15px;
+        height: max-content;
+        margin-bottom: 20px;
+
+        p {
+            grid-row: 1;
+            grid-column: 1;
+            margin: 0;
+        }
+        h3 {
+            grid-row: 1;
+            grid-column: 2 / span 3;
+            align-content: start;
+            font-size: 13px;
+        }
+        h2 {
+            grid-row: 1 / span 2;
+            grid-column: 2 / span 4;
+            align-content: center;
+            text-align: start;
+            font-size: 15px;
+            padding-bottom: 20px;
+        }
+        h4 {
+            grid-row: 1 / span 2;
+            grid-column: 2 / span 4;
+            align-content: end;
+            font-size: 12px;
+            text-align: justify;
+        }
+        #exemploDois {
+            grid-column: 1 / sapan 4;
+            grid-row: 3;
+
+            p{
+                font-size: 12px;
+            }
+            p:nth-child(2) {
+                grid-column: 1 / span 2;
+                justify-content: center;
+            }
+            p:nth-child(4) {
+                grid-column: 1 / span 2;
+                justify-content: center;
+            }
+            span {
+                font-size: 14px;
+            }
+        }
+    }
+    .passoTres {
+        border: 1px solid transparent;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+        background-color: var(--color-white);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        padding: 15px;
+        margin-bottom: 20px;
+
+        p {
+            grid-row: 1;
+            grid-column: 1;
+            margin: 0;
+        }
+        h3 {
+            grid-row: 1;
+            grid-column: 2 / span 3;
+            align-content: start;
+            font-size: 13px;
+        }
+        h2 {
+            grid-row: 1;
+            grid-column: 2 / span 4;
+            align-content: end;
+            text-align: start;
+            font-size: 15px;
+        }
+        h4 {
+            z-index: 1000;
+            grid-row: 2;
+            grid-column: 2 / span 4;
+            align-content: start;
+            font-size: 12px;
+            text-align: justify;
+        }
+        #exemploTres {
+            grid-column: 1 / sapan 4;
+            grid-row: 3;
+            align-content: end;
+            
+            display: grid;
+            grid-template-columns: repeat(3 , 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            height: max-content;
+
+            p:nth-child(1) {
+                grid-column: 1 / span 3;
+                grid-row: 1;
+                width: 230px;
+                height: max-content;
+                padding: 7px 4px;
+            }
+            p:nth-child(2) {
+                grid-column: 1 / span 3;
+                grid-row: 2;
+                row-gap: reverse;
+                width: 220px;
+                height: max-content;
+                margin: 5px 0 ;
+                padding: 7px 4px;
+            }
+        }
+    }
+
+    .passoQuatro {
+        border: 1px solid transparent;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+        background-color: var(--color-white);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        padding: 15px;
+        margin-bottom: 20px;
+
+        p {
+            grid-row: 1;
+            grid-column: 1;
+            margin: 0;
+        }
+        h3 {
+            grid-row: 1;
+            grid-column: 2 / span 3;
+            align-content: start;
+            font-size: 13px;
+        }
+        h2 {
+            grid-row: 1;
+            grid-column: 2 / span 4;
+            align-content: end;
+            text-align: start;
+            font-size: 15px;
+        }
+        h4 {
+            z-index: 1000;
+            grid-row: 2;
+            grid-column: 2 / span 4;
+            align-content: start;
+            font-size: 12px;
+            text-align: justify;
+        }
+        #exemploQuatro {
+            grid-column: 1 / sapan 4;
+            grid-row: 3;
+            align-content: center;
+
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 1;
+            
+            .estrelasExQuatro {
+                grid-column: 1 / span 2;
+                grid-row: 1;
+                justify-self: start;
+                margin-left: 10px;
+            }
+            span {
+                font-size: 15px;
+            }
+            p {
+                font-size: 12px;
+                grid-column: 2 / span 3;
+                grid-row: 1;
+                height: max-content;
+                width: 150px;
+                padding: 7px 1px;
+                justify-self: end;
+            }
+        }
+    }
+
+    /*Passo a Passo Profissional*/
+
+    .passoAPassoProfissional {
+        margin: 70px 0 0;
+        grid-column: 1 / span 5;
+        width: 80%;
+        justify-self: center;
+    }
+    
+    .passoAPassoProfissional > .passoUm {
+        grid-template-rows: 3;
+        grid-row: 2 / span 5;
+        grid-column: 1 / span 5;
+    }
+    .passoAPassoProfissional > .passoUm > #exemploUmProfissional {
+        grid-column: 1 / span 4;
+        grid-row: 3;
+        height: 70px;
+    
+        .addPhotoIcon {
+            width: 35px;
+            height: 35px;
+            border-radius: 7px;
+        }
+        .addPhotoIcon > span {
+            font-size: 18px;
+        }
+    }
+
+    .passoAPassoProfissional > .passoDois {
+        grid-template-rows: 3;
+        grid-row: 2 / span 5;
+        grid-column: 1 / span 5;
+
+        h2 {
+            grid-row: 1;
+            padding-top: 10px;
+        }
+        h4 {
+            grid-row: 1 / span 2;
+            align-content: center;
+        }
+
+    }
+    .passoAPassoProfissional > .passoDois > #exemploDoisProfissional {
+        grid-column: 1 / span 4;
+        grid-row: 2 / span 3;
+        height: 100px;
+        margin-top: 50px;
+        
+        p {
+            grid-column: 1 / span 2;
+            width: 85%;
+        }
+    }
+
+    .passoAPassoProfissional > .passoTres {
+        grid-template-rows: 3;
+        grid-row: 2 / span 5;
+        grid-column: 1 / span 5;
+    }
+    .passoAPassoProfissional > .passoTres > #exemploQuatro {
+        grid-row: 3;
+        grid-column: 1 / span 4;
+        height: 70px;
+
+        .estrelasExQuatro > span {
+            font-size: 18px;
+        }
+    }
+     
+
+    .perguntasFrequentes {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        font-size: 12px;
+        height: max-content;
+
+        h1 {
+            grid-row: 1;
+            grid-column: 1 / span 3;
+            text-align: center;
+            font-size: 20px;
+            align-self: center;
+        }
+        .pergunta01{
+            grid-row: 2;
+            grid-column: 1 / span 3;
+            width: 100%;
+            align-self: end;
+            padding: 10px 0;
+
+            h2 {
+                text-align: center;
+                line-height: 20px;
+                font-size: 17px;
+            }
+            p {
+                width: 90%;
+                justify-self: center;
+                text-align: center;
+            }
+        }
+        .pergunta02{
+            grid-row: 3;
+            grid-column: 1 / span 3;
+            width: 100%;
+            align-self: end;
+            padding: 10px 0;
+            
+            h2 {
+                text-align: center;
+            }
+            p {
+                text-align: center;
+                width: 90%;
+                justify-self: center;
+            }
+        }
+        .pergunta03{
+            grid-row: 4;
+            grid-column: 1 / span 3;
+            width: 100%;
+            align-self: end;
+            padding: 10px 0;
+            
+            display: grid;
+            grid-template-columns: 1;
+            grid-template-rows: repeat(2, 1fr);
+
+            h2 {
+                text-align: center;
+            }
+            p {
+                text-align: center;
+                width: 90%;
+                justify-self: center;
+            }
+        }
+        
+    }
+
+    footer {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(7, 1fr);
+        padding: 0 7px 0 25px;
+
+        .equipe {
+            grid-row: 1 / span 6;
+            grid-column: 1;
+            display: block;
+            align-items: center;
+            padding: 0;
+        }
+        .equipe  button{
+            font-size: 10px;
+            padding: 0;
+            width: max-content;
+        }
+        h2 {
+            font-size: 9px;
+            grid-row: 3;
+            grid-column: 2 / span 3;
+            justify-self: end;
+            text-align: end;
+            line-height: 12px;
+        }
+        #githubLink {
+            grid-row: 4;
+            grid-column: 2 / span 3;
+            font-size: 10px;
+            padding: 0;
+            justify-self: end;
+        }
+        p {
+            grid-row: 7;
+            grid-column: 2 / span 3;
+            font-size: 9px;
+            justify-self: end;
+            margin-bottom: 5px;
+        }
+        #logoEscrita {
+            grid-row: 7;
+            grid-column: 1;
+            justify-self: start;
+        }
+        
+    }
+}

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profissional logado</title>
+
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/pages/profissionalLogadoDashboard.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+
+<body>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-area">
+            <div class="wrapper">
+                <img src="assets/images/logo.png" alt="Logo da ResolveJá" class="logo">
+            </div>
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+
+        <div class="menu">
+            <a href="profissionalLogadoDashboard.html" class="menu-link menu-ativo">
+                <img src="assets/images/panel-icon.png" alt="">
+                <p>Painel</p>
+            </a>
+
+            <a href="profissionalLogadoPortfolio.html" class="menu-link">
+                <img src="assets/images/portfolio-icon.png" alt="">
+                <p>Meu Portfólio</p>
+            </a>
+
+            <a href="pageMensagemProfissional.html" class="menu-link">
+                <img src="assets/images/messages-icon.png" alt="">
+                <p>Mensagens</p>
+            </a>
+
+            <a href="avaliacoesProfissional.html" class="menu-link">
+                <img src="assets/images/star-icon.png" alt="">
+                <p>Avaliações</p>
+            </a>
+            <a href="configuracaoPerfilProfissional.html" class="menu-link perfil-link">
+                <span class="material-symbols-rounded">settings</span>
+                <p>Configurações</p>
+            </a>
+            <a href="Suporte.html" class="menu-link">
+                <img src="assets/images/suporte.svg" alt="">
+                <p>Suporte</p>
+            </a>
+            <a href="#" class="menu-link" id="botao-sair">
+                <img src="assets/images/sair.svg" alt="">
+                <p>Sair</p>
+            </a>
+        </div>
+
+        <div class="user-area">
+            <a href="configuracaoPerfilProfissional.html" class="user-box">
+                <img src="assets/images/profile-pic.png" alt="Foto de perfil do trabalhador">
+                <div class="user-info">
+                    <p class="nome-user">Marcos Pontes</p>
+                    <p class="tipo-user">Eletricista</p>
+                </div>
+            </a>
+        </div>
+
+    </aside>
+
+    <nav class="mobile-sidebar" id="sidebar-mobile">
+        <div class="logo-area">
+            <div class="wrapper">
+                <img src="assets/images/logo.png" alt="Logo da ResolveJá" class="logo">
+            </div>
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+        <span class="material-symbols-rounded">menu</span>
+    </nav>
+
+    <main>
+        <div class="topo">
+            <h1>Olá, Marcos</h1>
+            <p>Aqui está o resumo do seu perfil profissional hoje.</p>
+        </div>
+
+        <div class="numeros">
+            <div class="caixa-numero">
+                <div class="icone">
+                    <span class="material-symbols-rounded">star</span>
+                </div>
+                <div class="variacao variacao-ok">
+                    <p>0.2</p>
+                    <span class="material-symbols-rounded">trending_up</span>
+                </div>
+                <h3>4.9</h3>
+                <p>Avaliação média (34 avaliações)</p>
+            </div>
+
+            <div class="caixa-numero">
+                <div class="icone">
+                    <span class="material-symbols-rounded">visibility</span>
+                </div>
+                <div class="variacao">
+                    <p>0.0</p>
+                    <span class="material-symbols-rounded">steppers</span>
+                </div>
+                <h3>128</h3>
+                <p>Visualizações do perfil este mês</p>
+            </div>
+
+            <div class="caixa-numero">
+                <div class="icone">
+                    <span class="material-symbols-rounded">contacts</span>
+                </div>
+                <div class="variacao variacao-ruim">
+                    <p>-4</p>
+                    <span class="material-symbols-rounded">trending_down</span>
+                </div>
+                <h3>3</h3>
+                <p>Novas solicitações essa semana</p>
+            </div>
+        </div>
+
+        <div class="conteudo">
+            <div class="card">
+                <div class="card-topo">
+                    <h2 class="titulo-card">Solicitações recentes</h2>
+                    <a href="#" class="link-card">Ver todas</a>
+                </div>
+
+                <div class="pedido">
+                    <img src="assets/images/cliente_Mariana.png" alt="">
+                    <div class="pedido-info">
+                        <div class="pedido-topo">
+                            <p class="cliente">Mariana</p>
+                            <span class="horario">há 2 horas</span>
+                        </div>
+                        <p class="descricao-pedido">
+                            "Preciso trocar o quadro de disjuntores da minha casa, você tem
+                            horário essa semana?"
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pedido">
+                    <img src="assets/images/cliente_Mariana.png" alt="">
+                    <div class="pedido-info">
+                        <div class="pedido-topo">
+                            <p class="cliente">Daniel</p>
+                            <span class="horario">ontem</span>
+                        </div>
+                        <p class="descricao-pedido">
+                            Orçamento enviado aguardando resposta do cliente sobre a
+                            instalação de tomadas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pedido">
+                    <img src="assets/images/cliente_Mariana.png" alt="">
+                    <div class="pedido-info">
+                        <div class="pedido-topo">
+                            <p class="cliente">Pedro</p>
+                            <span class="horario">2 dias atrás</span>
+                        </div>
+                        <p class="descricao-pedido">
+                            Serviço de troca de chuveiro concluído e avaliado com 5 estrelas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-topo">
+                    <h2 class="titulo-card">Força do seu perfil</h2>
+                    <span class="texto-progresso">80%</span>
+                </div>
+
+                <div class="barra-container">
+                    <div class="barra">
+                        <div class="barra-dentro"></div>
+                    </div>
+                </div>
+
+                <ul class="lista-check">
+                    <li><span class="check">✓</span> Foto de perfil adicionada</li>
+                    <li><span class="check">✓</span> Descrição de serviço preenchida</li>
+                    <li><span class="check">✓</span> 6 fotos no portfólio</li>
+                    <li><span class="mais">+</span> Adicionar certificação</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-topo">
+                    <h2 class="titulo-card">Meu Portfólio</h2>
+                    <a href="#" class="link-card">Abrir Protfolio</a>
+                </div>
+
+                <div class="fotos">
+                    <img src="assets/images/homepageImages/quadroEletrico01.jpg" alt="">
+                    <img src="assets/images/homepageImages/quadroEletrico01.jpg" alt="">
+                    <img src="assets/images/homepageImages/quadroEletrico01.jpg" alt="">
+                    <img src="assets/images/homepageImages/quadroEletrico01.jpg" alt="">
+                    <img src="assets/images/homepageImages/quadroEletrico01.jpg" alt="">
+                    <img src="assets/images/homepageImages/quadroEletrico01.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-topo">
+                    <h2 class="titulo-card">Avaliações recentes</h2>
+                    <a href="#" class="link-card">Ver todas</a>
+                </div>
+
+                <div class="avaliacao">
+                    <div class="avaliacao-topo">
+                        <p class="nome-avaliacao">Raphael Coelho</p>
+                        <span class="estrelas">
+                            <span class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span>
+                        </span>
+                    </div>
+                    <p class="texto-avaliacao">
+                        "Pontual e explicou tudo antes de começar o serviço. Recomendo de mais!"
+                    </p>
+                </div>
+
+                <div class="avaliacao">
+                    <div class="avaliacao-topo">
+                        <p class="nome-avaliacao">Igor Rocha</p>
+                        <span class="estrelas">
+                            <span class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span>
+                        </span>
+                    </div>
+                    <p class="texto-avaliacao">
+                        "Resolveu um problema que outros dois eletricistas não conseguiram identificar."
+                    </p>
+                </div>
+
+                <div class="avaliacao">
+                    <div class="avaliacao-topo">
+                        <p class="nome-avaliacao">Kayque Santos</p>
+                        <span class="estrelas">
+                            <span class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span><span
+                                class="material-symbols-rounded">star</span>
+                        </span>
+                    </div>
+                    <p class="texto-avaliacao">
+                        "Resolveu um problema que outros dois eletricistas não conseguiram identificar."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const sidebarMobile = document.querySelector("#sidebar-mobile");
+        const sidebar = document.querySelector("#sidebar");
+        const zona = 30;
+
+        // abre o menu quando chega perto
+        document.addEventListener("mousemove", function (e) {
+            if (e.clientX < zona || e.clientX == zona) {
+                sidebar.classList.add("active");
+            }
+            else {
+                if (!sidebar.matches(":hover")) {
+                    sidebar.classList.remove("active");
+                }
+            }
+        });
+
+        sidebarMobile.addEventListener("click", function (e) {
+            e.stopPropagation();
+            if (sidebar.classList.contains("active-mobile")) {
+                sidebar.classList.remove("active-mobile");
+            } else {
+                sidebar.classList.add("active-mobile");
+            }
+        });
+
+        document.addEventListener("click", function (e) {
+            if (sidebar.classList.contains("active-mobile") && !sidebar.contains(e.target) && !sidebarMobile.contains(e.target)) {
+                sidebar.classList.remove("active-mobile");
+            }
+        });
+    </script>
+    <script src="scripts/dashboardProfissional.js"></script>
+    <script src="scripts/logout.js"></script>
+
+</body>
+
+</html>

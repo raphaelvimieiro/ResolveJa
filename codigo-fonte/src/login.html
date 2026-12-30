@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resolve-Já - Login</title>
+
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/pages/pagina-login.css">
+</head>
+<body>
+    <main>
+
+        <button class="close-button">
+            <img src="assets/images/voltar.svg" alt="voltar">
+        </button>
+
+        <div class="login-box">
+            <img src="assets/images/logo.png" alt="Logo Resolve-Já">
+
+            <h1>Resolve<span>Já</span></h1>
+
+            <form method="get" action="profissionalLogadoDashboard.html">
+                <input type="text" id="login" placeholder="Login:">
+
+                <div class="campo-senha">
+                    <input type="password" placeholder="Senha:" id="senha-login">
+                    <button class="senha__icone" type="button" aria-label="Mostrar senha" aria-pressed="false">
+                        <img src="assets/images/olho aberto.png" alt="" aria-hidden="true">
+                    </button>
+                </div>
+
+                <button class="botao-entrar" type="submit">ENTRAR</button>
+            </form>
+            <a href="recuperarsenha.html">Esqueci minha senha</a>
+
+            <p>
+                Não possui cadastro?
+                <a href="cadastrocliente.html">Cadastre-se</a>
+            </p>
+        
+        </div>
+
+    </main>
+    <script src="scripts/dadosTeste.js"></script>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/login.js"></script>
+    <script>
+        let campoLogin = document.querySelector('#login');
+        let campoSenha = document.querySelector('#senha-login');
+        let botaoEntrar = document.querySelector('.botao-entrar');
+        let formulario = document.querySelector('form');
+
+        formulario.addEventListener('submit', (evento)=>{
+            evento.preventDefault();
+
+            let usuario = User.find(campoLogin.value);
+
+            if (!usuario || usuario.senha !== campoSenha.value) {
+                alert('Login ou senha inválidos.');
+                return;
+            }
+
+            localStorage.setItem('usuarioLogado', usuario.email);
+            window.location.href = usuario.tipo === 'profissional'
+                ? 'profissionalLogadoDashboard.html'
+                : 'pagina-cliente.html';
+        });
+    </script>
+</body>
+
+</html>
+
+
+
+

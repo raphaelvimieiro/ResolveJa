@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliar profissional</title>
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/pages/avaliarProfissional.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-area">
+            <p class="logo-text">Resolve<span>Já</span></p>
+        </div>
+        <div class="menu">
+            <a href="configuracaoPerfilCliente.html" class="menu-link">
+                <img src="assets/images/panel-icon.png" alt="">
+                <p>Perfil</p>
+            </a>
+            <a href="pageMensagemCliente.html" class="menu-link">
+                <img src="assets/images/messages-icon.png" alt="">
+                <p>Mensagens</p>
+            </a>
+            <a href="avaliarProfissional.html" class="menu-link menu-ativo">
+                <span class="material-symbols-rounded">star</span>
+                <p>Avaliar profissional</p>
+            </a>
+
+            <a href="Suporte.html" class="menu-link">
+                <img src="assets/images/suporte.svg" alt="">
+                <p>Suporte</p>
+            </a>
+            <a href="#" class="menu-link" id="botao-sair">
+                <img src="assets/images/sair.svg" alt="">
+                <p>Sair</p>
+            </a>
+        </div>
+
+        <a href="configuracaoPerfilCliente.html" class="user-box">
+            <img src="assets/images/profile-pic.png" alt="Foto de perfil do cliente">
+            <div class="user-info">
+                <p class="nome-user">Cliente</p>
+                <p class="tipo-user">Cliente</p>
+            </div>
+        </a>
+    </aside>
+
+    <nav class="mobile-sidebar" id="sidebar-mobile">
+        <p class="logo-text">Resolve<span>Já</span></p>
+        <span class="material-symbols-rounded">menu</span>
+    </nav>
+
+    <main class="avaliacoes-cliente">
+        <a class="btn-voltar" href="pagina-cliente.html">← Voltar</a>
+        <h1>Avaliar profissionais</h1>
+        <p class="subtitulo">Conte como foi sua experiência com os profissionais que você contatou.</p>
+        <section id="lista-avaliacoes" class="lista-avaliacoes" aria-live="polite"></section>
+    </main>
+
+    <script>
+        const sidebar = document.querySelector("#sidebar");
+        const sidebarMobile = document.querySelector("#sidebar-mobile");
+        const zona = 30;
+
+        document.addEventListener("mousemove", function (evento) {
+            if (evento.clientX >= window.innerWidth - zona) {
+                sidebar.classList.add("active");
+            } else if (!sidebar.matches(":hover")) {
+                sidebar.classList.remove("active");
+            }
+        });
+
+        sidebarMobile.addEventListener("click", function (evento) {
+            evento.stopPropagation();
+            sidebar.classList.toggle("active-mobile");
+        });
+
+        document.addEventListener("click", function (evento) {
+            if (sidebar.classList.contains("active-mobile") &&
+                !sidebar.contains(evento.target) &&
+                !sidebarMobile.contains(evento.target)) {
+                sidebar.classList.remove("active-mobile");
+            }
+        });
+    </script>
+    <script src="./scripts/scripts.js"></script>
+    <script src="./scripts/perfilClienteLogado.js"></script>
+    <script src="./scripts/avaliarProfissional.js"></script>
+    <script src="./scripts/logout.js"></script>
+</body>
+
+</html>

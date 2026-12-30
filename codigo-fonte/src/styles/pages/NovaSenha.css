@@ -1,0 +1,221 @@
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: var(--color-bg);
+    color: var(--color-blue);
+    font-family: var(--default-font);
+}
+
+.nova-senha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(100% - 32px, 440px);
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0 auto;
+    padding: clamp(32px, 8vh, 96px) 0 40px;
+}
+
+.logo {
+    width: clamp(104px, 18vw, 192px);
+    height: auto;
+    object-fit: contain;
+}
+
+.nome-marca {
+    width: 100%;
+    margin-top: clamp(8px, 1.5vw, 12px);
+    font-size: clamp(16px, 1.5vw, 19px);
+    font-weight: 700;
+    letter-spacing: -0.4px;
+    text-align: center;
+}
+
+.nome-marca span {
+    color: var(--color-blue);
+}
+
+.nome-marca strong {
+    color: var(--color-orange);
+    font-weight: 700;
+}
+
+h1 {
+    width: 100%;
+    margin: clamp(8px, 1.5vw, 9px) 0 clamp(18px, 2.5vw, 24px);
+    font-size: clamp(13px, 1.2vw, 15px);
+    font-weight: 400;
+    letter-spacing: 0.7px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 360px);
+    max-width: 100%;
+}
+
+label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+input {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 2px solid var(--color-blue);
+    border-radius: 22px;
+    outline: none;
+    background: transparent;
+    color: var(--color-blue);
+    font-family: var(--default-font);
+    font-size: clamp(14px, 1.2vw, 16px);
+}
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha + label + .campo-senha {
+    margin-top: 8px;
+}
+
+.campo-senha input {
+    padding-right: 54px;
+}
+
+.campo-senha .senha__icone {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    display: grid;
+    width: 32px;
+    height: 32px;
+    min-height: 0;
+    margin: 0;
+    padding: 5px;
+    border: 0;
+    border-radius: 50%;
+    place-items: center;
+    background: transparent;
+    box-shadow: none;
+    transform: translateY(-50%);
+}
+
+.campo-senha .senha__icone:hover,
+.campo-senha .senha__icone:focus-visible {
+    background-color: rgb(10 16 49 / 10%);
+}
+
+.campo-senha .senha__icone:focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 1px;
+}
+
+.campo-senha .senha__icone img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+input::placeholder {
+    color: #777777;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px rgba(10, 16, 49, 0.18);
+}
+
+button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 24px;
+    border: 0;
+    border-radius: 22px;
+    background-color: var(--color-blue);
+    color: #aeb0c3;
+    box-shadow: 1px 3px 5px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    font-family: var(--default-font);
+    font-size: clamp(13px, 1.2vw, 15px);
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+button:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 1px 4px 7px rgba(0, 0, 0, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 375px) {
+    .nova-senha {
+        width: min(100% - 24px, 360px);
+        padding-top: 28px;
+    }
+
+    .logo {
+        width: 104px;
+    }
+
+    .nome-marca {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 12px;
+        margin-bottom: 16px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    input,
+    button {
+        min-height: 46px;
+    }
+}
+
+@media (min-width: 480px) {
+    .nova-senha {
+        padding-top: clamp(48px, 9vh, 112px);
+    }
+}
+
+@media (min-width: 768px) {
+    .nova-senha {
+        width: min(100% - 64px, 480px);
+    }
+
+    form {
+        width: 360px;
+    }
+}
+
+@media (min-width: 1366px) {
+    .nova-senha {
+        padding-top: clamp(64px, 11vh, 144px);
+    }
+}
+
+@media (min-width: 1920px) {
+    .nova-senha {
+        padding-top: 160px;
+    }
+}
